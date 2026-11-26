@@ -1,0 +1,18 @@
+   
+   {
+    "Valido":  {
+      "email": "qa@biblioteca.com",
+      "senha": "Cypress123!"
+      },
+        
+      "Cadsastro":  {
+      "email": "silas@biblioteca.com",
+      "senha": "Cypress123!",
+      "nome": "Silas",
+      "telefone":"13999888555",
+      "perfil": "leitor"
+      }
+
+    }
+
+

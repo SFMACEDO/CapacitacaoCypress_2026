@@ -1,0 +1,69 @@
+Cypress_2026
+
+Criar rep no git
+Copiar URL (https://github.com/SFMACEDO/CapacitacaoCypress_2026.git)
+Criar pasta de trabalho (C:\Users\minsait\OneDrive - Indra\Área de Trabalho\CapacitacaoInternaMinsait\Cypress\CapacitacaoCypress_2026)
+Abrir pasta com git bash
+Clonar rep
+abrir vscode 
+npm init -y (inicia um projeto nodeJs)
+npm instal cypress --save-dev
+npx cypress open
+selecionar E2E testing
+
+git branch
+git status
+git add .
+git commit -m "iniciando o projeto"
+git push
+
+
+Live Server para deixar disponivel aplicação para teste
+clicar no GoLive para abrir a apalicação
+
+Edite studio
+Record
+
+
+ it('Realizar cadastro de livro', () => {
+  cy.visit('http://127.0.0.1:5500/Biblioteca_QA_Cypress%20(2)/Biblioteca_QA_Cypress/Biblioteca_QA_Cypress/index.html')
+
+ var login ={
+   email: 'qa@biblioteca.com',
+   senha: 'Cypress123!',
+   enter: 'entrar',
+   sair: 'sair'
+  }
+
+ cy.get('input[id="login-email"]').type(login.email)
+ cy.get('input[id="login-password"]').type(login.senha)
+ cy.get('button[data-cy="login-submit"]').click(login.entrar)
+ cy.get('body > main > p').should('have.text', 'Aplicação fictícia para praticar automação de testes com Cypress.')
+cy.get('[data-cy="nav-book-form"]').click();
+cy.get('[data-cy="book-title"]').click();
+cy.get('[data-cy="book-title"]').type('1964');
+cy.get('[data-cy="book-author"]').click();
+cy.get('[data-cy="book-author"]').type('George Orwell');
+cy.get('[data-cy="book-category"]').select('Educação');
+cy.get('[data-cy="book-title"]').click();
+cy.get('[data-cy="book-title"]').clear();
+cy.get('[data-cy="book-title"]').type('1984');
+cy.get('[data-cy="book-year"]').click();
+cy.get('[data-cy="book-year"]').type('1949');
+cy.get('[data-cy="book-category"]').select('Romance');
+cy.get('[data-cy="book-isbn"]').click();
+cy.get('[data-cy="book-isbn"]').type('123456');
+cy.get('[data-cy="condition-used"]').check();
+cy.get('[data-cy="book-featured"]').check();
+cy.get('[data-cy="book-save"]').click();
+ 
+})
+
+
+ var cadastroLivro ={
+   titulo: 'A Revolucao dos Bichos',
+   autor: 'George Orwell',
+   isbn: '123456',
+   ano: '1945'
+   quantidade: 3
+  }

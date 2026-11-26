@@ -1,0 +1,18 @@
+{
+  "name": "capacitacaocypress_2026",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "## Executar Abra `index.html` diretamente no navegador ou use o Live Server do VS Code. Usuário de demonstração: `qa@biblioteca.com` / `Cypress123!`",
+  "dependencies": {
+    "-": "^0.0.1-security.1",
+    "cypress": "^16.3.0",
+    "save": "^2.9.0"
+  },
+  "devDependencies": {}
+}

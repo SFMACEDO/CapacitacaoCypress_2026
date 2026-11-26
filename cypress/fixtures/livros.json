@@ -1,0 +1,31 @@
+{
+    "Livro_1": {
+        "titulo": "A Revolucao dos Bichos",
+        "autor": "George Orwell",
+        "isbn": "12345",
+        "categoria": "Romance",
+        "ano": "1945",
+        "quantidade": "3"
+  },
+
+
+    "Livro_2": {
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "isbn": "12345",
+        "categoria": "Romance",
+        "ano": "1945",
+        "quantidade": "5"
+  },
+
+
+      "Livro_3": {
+        "titulo": "Pai rico pai pobre",
+        "autor": "Robert Kiyosaki",
+        "isbn": "12345",
+        "categoria": "Educação",
+        "ano": "1997",
+        "quantidade": "7"
+  }
+    
+}
